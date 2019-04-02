@@ -1,5 +1,5 @@
--Description: The ability to not be seen behind objects
+-Description: To not be seen by hiding behind objects
 
--Example: You will see props that will allow the player to hide behind to avoid detection
+-Example: In-game props can be hidden behind in order to avoid detection
 
--Implementation: You will be able to hide behind a object. 
+-Implementation: Player can only be seen if a raycast from an NPC to the player hits the player first, instead of an object that the player could be hiding behind.
